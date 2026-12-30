@@ -4,7 +4,7 @@ Linux, kernels, and side projects. Some repositories are private.
 
 ## Personal Projects
 
-- [Colorful Control Center](https://github.com/DhonnanWork/colorful-control-center) — Native Linux control center for the COLORFUL P15 (Clevo CC30): fan modes, custom fan curves, performance profiles, keyboard RGB, and telemetry via a local REST API.
+- [Colorful-Laptop-Hardware-Control](https://github.com/DhonnanWork/Colorful-Laptop-Hardware-Control) — Native Linux control center for the COLORFUL P15 (Clevo CC30): fan modes, custom fan curves, performance profiles, keyboard RGB, and telemetry via a local REST API.
 - [Integrated Strategies Arknights DB](https://github.com/DhonnanWork/integrated-strategies-arknights-db) — Offline community database for Arknights Integrated Strategies (IS2–IS7): events, collectibles, stages, endings, images, docs, and query scripts.
 - [genshin-anti-flashbang](https://github.com/DhonnanWork/genshin-anti-flashbang) — Lightweight eye-protecting utility that fades sudden white screen flashes in Genshin Impact.
 - [Multi-Language-Live_Transcribe-Translate](https://github.com/DhonnanWork/Multi-Language-Live_Transcribe-Translate) — Local GPU-accelerated live transcriber and translator for YouTube streams, files, and microphone input.
